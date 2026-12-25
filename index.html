@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9e9">
+<title>Rohit & Pooja | Wedding Celebration</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--rose:#b96f78;--deep:#713d49;--gold:#bd9a5c;--ink:#573e43;--paper:#fffaf7;--pink:#f7e7e7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit}.serif{font-family:'Cormorant Garamond',serif}.nav{position:fixed;z-index:20;top:12px;left:50%;transform:translateX(-50%);width:min(94%,850px);display:flex;justify-content:center;gap:clamp(10px,3vw,28px);padding:12px 18px;border:1px solid #ead9d4;border-radius:40px;background:#fffaf7df;backdrop-filter:blur(12px);box-shadow:0 8px 30px #75424b12}.nav a{text-decoration:none;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#78565b}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:110px 22px 70px;background:radial-gradient(ellipse at 50% 45%,#fff 0,#fff8f4 48%,#f5e2e3 100%)}.hero:before,.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #c5a56b55;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}.hero:after{width:350px;height:350px;border-style:dashed;animation:spin 70s linear infinite}.ornament{color:var(--gold);font-size:30px;letter-spacing:12px}.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#a77d65}.monogram{width:74px;height:74px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:24px auto;color:var(--gold);font:34px 'Cormorant Garamond',serif;animation:appear 1.8s both}.hero h1{font:clamp(54px,11vw,100px)/.86 'Cormorant Garamond',serif;font-weight:500;margin:18px 0;color:var(--deep)}.amp{font-style:italic;color:var(--gold);font-size:.65em}.hero .date-line{font:22px 'Cormorant Garamond',serif;letter-spacing:4px;margin:28px 0 10px}.sub{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#98777a}.btn{border:1px solid var(--gold);background:transparent;color:var(--deep);padding:13px 23px;border-radius:30px;letter-spacing:2px;text-transform:uppercase;font-size:10px;cursor:pointer;transition:.3s}.btn:hover{background:var(--deep);color:white;border-color:var(--deep)}.reveal-wrap{margin-top:30px}.reveal-card{max-height:0;opacity:0;overflow:hidden;transition:max-height 1.2s ease,opacity 1s ease}.reveal-card.open{max-height:500px;opacity:1}.reveal-card p{font:22px 'Cormorant Garamond',serif;line-height:1.45}.sparkle{position:absolute;color:#c4a56d;animation:twinkle 2.4s infinite alternate}.s1{top:20%;left:13%}.s2{top:28%;right:14%;animation-delay:.7s}.s3{bottom:19%;left:19%;animation-delay:1.2s}.s4{bottom:24%;right:17%;animation-delay:.3s}
+section{padding:90px 22px;position:relative}.section-inner{max-width:1000px;margin:auto;text-align:center}.kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}h2{font:clamp(40px,7vw,62px)/1 'Cormorant Garamond',serif;font-weight:500;color:var(--deep);margin:13px 0 18px}.intro{max-width:570px;margin:0 auto 35px;line-height:1.8;font-size:14px;color:#856b6d}.countdown{background:linear-gradient(145deg,#f5e3e4,#fff8f4);overflow:hidden}.count-grid{display:flex;justify-content:center;gap:clamp(12px,5vw,45px);margin:34px auto}.count-unit strong{display:block;font:clamp(40px,8vw,65px) 'Cormorant Garamond',serif;color:var(--deep);font-weight:500}.count-unit span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#98777a}.count-note{font-size:11px;letter-spacing:2px;color:#98777a}.events{background:#fffaf7}.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;text-align:left;margin-top:38px}.event{background:#fff;border:1px solid #eadbd5;padding:28px 25px;position:relative;overflow:hidden;box-shadow:0 12px 35px #7a4a4a0a;transition:transform .3s}.event:hover{transform:translateY(-5px)}.event:after{content:"✦";position:absolute;right:16px;top:12px;color:#d5bd8c;font-size:22px}.event .num{font:42px 'Cormorant Garamond',serif;color:var(--gold)}.event h3{font:30px 'Cormorant Garamond',serif;color:var(--deep);margin:3px 0 12px}.event p{font-size:12px;line-height:1.8;color:#80696c;margin:5px 0}.event .dress{margin:14px 0;color:#a17c60}.event .btn{margin-top:13px;padding:10px 15px;font-size:9px}.story{background:#f9eeee}.story-box{max-width:650px;margin:auto;border:1px solid #d9c3b5;padding:35px 25px;background:#fff9f6}.story-box p{font:21px/1.6 'Cormorant Garamond',serif;color:#76575c}.venue{background:#fffaf7}.venue-card{max-width:700px;margin:30px auto 0;padding:35px 25px;background:linear-gradient(135deg,#f7e8e7,#fff9f5);border:1px solid #e7d6ca}.venue-card h3{font:34px 'Cormorant Garamond',serif;color:var(--deep);margin:8px}.venue-card p{font-size:13px;line-height:1.8}.venue-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.footer{text-align:center;padding:55px 20px;background:#70434d;color:#fff3ec}.footer .names{font:42px 'Cormorant Garamond',serif}.footer p{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e6c9bf}
+.petal{position:fixed;top:-20px;z-index:30;pointer-events:none;color:#d8a6a9;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}@keyframes appear{from{opacity:0;transform:scale(.6) rotate(-15deg)}to{opacity:1;transform:scale(1) rotate(0)}}@keyframes twinkle{from{opacity:.25;transform:scale(.7)}to{opacity:1;transform:scale(1.2)}}
+@media(max-width:620px){.nav{gap:12px;padding:11px 12px}.nav a{font-size:8px;letter-spacing:1px}.event-grid{grid-template-columns:1fr}section{padding:72px 18px}.hero:before{width:270px;height:270px}.hero:after{width:300px;height:300px}}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="#home">Home</a><a href="#countdown">Countdown</a><a href="#events">Festivities</a><a href="#story">Our Story</a><a href="#venue">Venue</a></nav>
+<header class="hero" id="home">
+  <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span><span class="sparkle s4">✦</span>
+  <div>
+    <div class="eyebrow">Together with our families</div>
+    <div class="monogram">R <span style="font-size:17px">&</span> P</div>
+    <div class="ornament">❧ ❀ ❧</div>
+    <h1>Rohit <span class="amp">&</span><br>Pooja</h1>
+    <div class="sub">joyfully invite you to celebrate their wedding</div>
+    <div class="reveal-wrap">
+      <button class="btn" id="revealBtn">✦ &nbsp; Pull to Reveal &nbsp; ✦</button>
+      <div class="reveal-card" id="revealCard">
+        <p>Two hearts, one beautiful journey.<br>Save the date for our celebration</p>
+        <div class="date-line">21 · 03 · 2027</div>
+        <div class="sub">Sunday · Wedding Day</div>
+      </div>
+    </div>
+  </div>
+</header>
+<section class="countdown" id="countdown"><div class="section-inner">
+  <div class="kicker">The celebration begins in</div><h2>Counting Our Blessings</h2>
+  <p class="intro">The days are getting closer to the moment we say “I do”. We cannot wait to celebrate with you.</p>
+  <div class="count-grid">
+    <div class="count-unit"><strong id="days">---</strong><span>Days</span></div>
+    <div class="count-unit"><strong id="hours">--</strong><span>Hours</span></div>
+    <div class="count-unit"><strong id="minutes">--</strong><span>Minutes</span></div>
+    <div class="count-unit"><strong id="seconds">--</strong><span>Seconds</span></div>
+  </div>
+  <div class="count-note">21 MARCH 2027 · WEDDING DAY</div>
+  <p style="margin-top:25px"><button class="btn" onclick="addCalendar('wedding')">＋ Add Wedding to Calendar</button></p>
+</div></section>
+<section class="events" id="events"><div class="section-inner">
+  <div class="kicker">The wedding celebrations</div><h2>Wedding Festivities</h2>
+  <p class="intro">Four beautiful occasions, a lifetime of memories. Your presence will make every moment brighter.</p>
+  <div class="event-grid">
+    <article class="event"><div class="num">18</div><div class="kicker">March 2027</div><h3>Haldi</h3><p>A little sunshine, laughter and blessings as we begin the celebrations.</p><p><b>Venue:</b> Deobhog, Chhattisgarh</p><p class="dress"><b>Dress Code:</b> To be announced</p><button class="btn" onclick="addCalendar('haldi')">Add to Calendar</button></article>
+    <article class="event"><div class="num">19</div><div class="kicker">March 2027</div><h3>Mehendi</h3><p>Colourful traditions, music and beautiful memories with our loved ones.</p><p><b>Venue:</b> Deobhog, Chhattisgarh</p><p class="dress"><b>Dress Code:</b> To be announced</p><button class="btn" onclick="addCalendar('mehendi')">Add to Calendar</button></article>
+    <article class="event"><div class="num">20</div><div class="kicker">March 2027</div><h3>Sangeet</h3><p>An evening of music, dance and celebration.</p><p><b>Venue:</b> Alishan Palace, Kantabanji</p><p class="dress"><b>Dress Code:</b> To be announced</p><button class="btn" onclick="addCalendar('sangeet')">Add to Calendar</button></article>
+    <article class="event"><div class="num">21</div><div class="kicker">March 2027</div><h3>Wedding</h3><p>With the blessings of our families, we begin our forever.</p><p><b>Venue:</b> Alishan Palace, Kantabanji</p><p class="dress"><b>Dress Code:</b> To be announced</p><button class="btn" onclick="addCalendar('wedding')">Add to Calendar</button></article>
+  </div>
+</div></section>
+<section class="story" id="story"><div class="section-inner">
+  <div class="kicker">A beautiful beginning</div><h2>Our Story</h2>
+  <div class="story-box"><div class="ornament">❧</div><p>Every love story is beautiful, but ours is our favourite. We are looking forward to beginning this new chapter surrounded by the people who mean the most to us.</p><p style="font-size:15px">Rohit & Pooja</p></div>
+</div></section>
+<section class="venue" id="venue"><div class="section-inner">
+  <div class="kicker">We look forward to welcoming you</div><h2>How to Reach</h2>
+  <div class="venue-card"><div class="ornament">⌖</div><h3>Alishan Palace</h3><p>Kantabanji, Odisha, India<br><span style="font-size:11px;color:#98777a">Sangeet · 20 March 2027 &nbsp; | &nbsp; Wedding · 21 March 2027</span></p>
+  <div class="venue-actions"><a class="btn" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Alishan+Palace+Kantabanji">Get Directions</a><button class="btn" onclick="addCalendar('sangeet')">Save Sangeet</button></div></div>
+  <p class="intro" style="margin-top:25px">Haldi and Mehendi celebrations will take place in Deobhog, Chhattisgarh.</p>
+</div></section>
+<footer class="footer"><div class="names">Rohit & Pooja</div><p>With love · March 2027</p><div style="font-size:23px;color:#d9b98b">✦ ❀ ✦</div></footer>
+<script>
+const weddingDate = new Date('2027-03-21T00:00:00+05:30').getTime();
+function tick(){let diff=weddingDate-Date.now();if(diff<0)diff=0;document.getElementById('days').textContent=Math.floor(diff/86400000);document.getElementById('hours').textContent=String(Math.floor(diff/3600000)%24).padStart(2,'0');document.getElementById('minutes').textContent=String(Math.floor(diff/60000)%60).padStart(2,'0');document.getElementById('seconds').textContent=String(Math.floor(diff/1000)%60).padStart(2,'0')}
+tick();setInterval(tick,1000);
+document.getElementById('revealBtn').addEventListener('click',()=>{document.getElementById('revealCard').classList.toggle('open');document.getElementById('revealBtn').textContent=document.getElementById('revealCard').classList.contains('open')?'✦  Hide the Date  ✦':'✦  Pull to Reveal  ✦';petals(28)});
+function petals(n){for(let i=0;i<n;i++){let p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'✿':'✧';p.style.left=Math.random()*100+'vw';p.style.fontSize=(10+Math.random()*15)+'px';p.style.animationDuration=(3+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),7500)}}
+const events={
+ haldi:{title:'Haldi - Rohit & Pooja',date:'20270318',venue:'Deobhog, Chhattisgarh'},
+ mehendi:{title:'Mehendi - Rohit & Pooja',date:'20270319',venue:'Deobhog, Chhattisgarh'},
+ sangeet:{title:'Sangeet - Rohit & Pooja',date:'20270320',venue:'Alishan Palace, Kantabanji'},
+ wedding:{title:'Wedding - Rohit & Pooja',date:'20270321',venue:'Alishan Palace, Kantabanji'}
+};
+function addCalendar(key){const e=events[key],start=e.date;let d=new Date(Date.UTC(+start.slice(0,4),+start.slice(4,6)-1,+start.slice(6,8)+1));let end=d.toISOString().slice(0,10).replaceAll('-','');const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Rohit and Pooja//Wedding Invitation//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:'+key+'-rohit-pooja-2027@wedding-invite','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),
+'DTSTART;VALUE=DATE:'+start,'DTEND;VALUE=DATE:'+end,'SUMMARY:'+e.title,'LOCATION:'+e.venue,'DESCRIPTION:Wedding celebrations of Rohit and Pooja.','END:VEVENT','END:VCALENDAR'].join('\r\n');const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=key+'-rohit-pooja.ics';a.click();URL.revokeObjectURL(url)}
+</script>
+</body></html>
